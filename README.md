@@ -1,3 +1,6 @@
+> **[Turbo MM переехал в an-nikolaev/turbo-mm](https://github.com/an-nikolaev/turbo-mm).**
+> Здесь осталась версия [0.56.0](https://github.com/iBljad/turbo-mm/releases/tag/v0.56.0) для обновления ранее установленных приложений. После установки проверьте обновления ещё раз. [Новые версии](https://github.com/an-nikolaev/turbo-mm/releases/latest) · [Сообщить о проблеме](https://github.com/an-nikolaev/turbo-mm/issues)
+
 # Turbo MM
 
 **100% вайбкода, 0% гарантий.**

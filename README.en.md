@@ -1,3 +1,6 @@
+> **[Turbo MM has moved to an-nikolaev/turbo-mm](https://github.com/an-nikolaev/turbo-mm).**
+> This repository keeps [0.56.0](https://github.com/iBljad/turbo-mm/releases/tag/v0.56.0) available for older installations. Check for updates again after installing it. [Latest release](https://github.com/an-nikolaev/turbo-mm/releases/latest) · [Report an issue](https://github.com/an-nikolaev/turbo-mm/issues)
+
 # Turbo MM
 
 **100% vibe-coded, 0% guarantees.**
